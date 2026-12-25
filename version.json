@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "2.0.3",
-  "changelogAr": "تحديث v2.0.3: إضافة زر التحقق من التحديثات داخل الإعدادات لعرض نافذة التحديث فور توفر نسخة جديدة",
-  "changelogEn": "Update v2.0.3: Added Check for Updates button in Settings to trigger the update dialog anytime",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.0.3/ScreenRecorderPro-v2.0.3.apk"
+  "versionCode": 33,
+  "versionName": "2.1.1",
+  "changelogAr": "تحديث v2.1.1: إمكانية إزالة العلامة المائية لمدة ساعة واحدة بمشاهدة إعلان، وإضافة إعلان بعد حفظ الفيديو في المحرر (نسخة PRO بدون إعلانات نهائيًا)",
+  "changelogEn": "Update v2.1.1: Watch a rewarded ad to remove the watermark for 1h, plus post-export interstitial for Free tier (PRO stays 100% ad-free)",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.1.1/ScreenRecorderPro-v2.1.1.apk"
 }
