@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "2.1.2",
-  "changelogAr": "تحديث v2.1.2: تحسينات عامة في الأداء والاستقرار بعد إنهاء التسجيل",
-  "changelogEn": "Update v2.1.2: General performance and stability improvements",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.1.2/ScreenRecorderPro-v2.1.2.apk"
+  "versionCode": 35,
+  "versionName": "2.1.3",
+  "changelogAr": "تحديث عاجل v2.1.3: إصلاح مشكلة توقف التسجيل وإغلاقه تلقائيًا على أندرويد الحديث وأثناء اللعب",
+  "changelogEn": "Critical fix v2.1.3: Resolved automatic recording stop on Android 14/15 and during games",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.1.3/ScreenRecorderPro-v2.1.3.apk"
 }
