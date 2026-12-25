@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "2.1.9",
-  "changelogAr": "تحديث v2.1.9: طلب معدل تحديث الشاشة المطابق للفريم المختار تلقائيًا أثناء التسجيل",
-  "changelogEn": "Update v2.1.9: Automatically requests matching display refresh rate while recording",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.1.9/ScreenRecorderPro-v2.1.9.apk"
+  "versionCode": 43,
+  "versionName": "2.2.1",
+  "changelogAr": "تحديث v2.2.1: ترقية استكشاف الهاردوير الرسمي لعرض الدقات والفريمات الحقيقية لكل جهاز فقط",
+  "changelogEn": "Update v2.2.1: Upgraded official hardware detection for strictly genuine resolutions and FPS per device",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.1/ScreenRecorderPro-v2.2.1.apk"
 }
