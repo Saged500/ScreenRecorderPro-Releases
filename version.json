@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "2.1.7",
-  "changelogAr": "تحديث v2.1.7: عرض الفريمات المدعومة فعليًا لكل دقة فيديو حسب الشاشة والهاردوير وإصلاح زر إذن البطارية",
-  "changelogEn": "Update v2.1.7: Per-resolution hardware & refresh-rate FPS options and battery permission button fix",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.1.7/ScreenRecorderPro-v2.1.7.apk"
+  "versionCode": 41,
+  "versionName": "2.1.9",
+  "changelogAr": "تحديث v2.1.9: طلب معدل تحديث الشاشة المطابق للفريم المختار تلقائيًا أثناء التسجيل",
+  "changelogEn": "Update v2.1.9: Automatically requests matching display refresh rate while recording",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.1.9/ScreenRecorderPro-v2.1.9.apk"
 }
