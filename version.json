@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "2.1.5",
-  "changelogAr": "تحديث v2.1.5: إصلاح خطأ بدء التسجيل وتحسين التوافق مع جميع الهواتف والألعاب",
-  "changelogEn": "Update v2.1.5: Fixed recording start errors and improved device compatibility",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.1.5/ScreenRecorderPro-v2.1.5.apk"
+  "versionCode": 38,
+  "versionName": "2.1.6",
+  "changelogAr": "تحديث v2.1.6: تحسينات عامة في الأداء والاستقرار",
+  "changelogEn": "Update v2.1.6: General performance and stability improvements",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.1.6/ScreenRecorderPro-v2.1.6.apk"
 }
