@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "2.2.4",
-  "changelogAr": "تحديث v2.2.4: إرجاع خيار اتجاه الفيديو (تلقائي / عمودي / أفقي) مع شرح استخدام كل وضع وتحسين الاتجاه التلقائي للألعاب",
-  "changelogEn": "Update v2.2.4: Restored Video Orientation (Auto / Portrait / Landscape) with usage guide and improved auto-orientation for games",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.4/ScreenRecorderPro-v2.2.4.apk"
+  "versionCode": 47,
+  "versionName": "2.2.5",
+  "changelogAr": "تحديث v2.2.5: إرجاع الفيس كام، أزرار الكاميرا والمايك من الزر العائم قبل وأثناء التسجيل، وإصلاح وتطوير أنيميشن Liquid Glass",
+  "changelogEn": "Update v2.2.5: Restored Facecam, added live Camera & Mic toggles to the floating bubble, and fixed & upgraded Liquid Glass animations",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.5/ScreenRecorderPro-v2.2.5.apk"
 }
