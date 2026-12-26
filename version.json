@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "2.2.1",
-  "changelogAr": "تحديث v2.2.1: ترقية استكشاف الهاردوير الرسمي لعرض الدقات والفريمات الحقيقية لكل جهاز فقط",
-  "changelogEn": "Update v2.2.1: Upgraded official hardware detection for strictly genuine resolutions and FPS per device",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.1/ScreenRecorderPro-v2.2.1.apk"
+  "versionCode": 45,
+  "versionName": "2.2.3",
+  "changelogAr": "تحديث v2.2.3: إضافة نظام أكواد الأخطاء مع زر نسخ التقرير للدعم السريع",
+  "changelogEn": "Update v2.2.3: Added structured error codes and one-tap report copying for fast support",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.3/ScreenRecorderPro-v2.2.3.apk"
 }
