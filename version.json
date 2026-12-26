@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "2.2.7",
-  "changelogAr": "تحديث v2.2.7: إضافة التفعيل المباشر عبر معرّف الجهاز (Device ID) مع زر نسخ بجانب نظام الأكواد القديم",
-  "changelogEn": "Update v2.2.7: Added direct Device ID activation with one-tap copy alongside classic activation codes",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.7/ScreenRecorderPro-v2.2.7.apk"
+  "versionCode": 50,
+  "versionName": "2.2.8",
+  "changelogAr": "تحديث v2.2.8: إظهار المعرف الخاص بك (ID) دائمًا مع زر النسخ ودعم إعادة التفعيل الفوري بعد الإيقاف",
+  "changelogEn": "Update v2.2.8: Always-visible Device ID with Copy button and instant re-activation after disabling",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.8/ScreenRecorderPro-v2.2.8.apk"
 }
