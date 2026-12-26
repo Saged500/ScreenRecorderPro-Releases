@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "2.2.3",
-  "changelogAr": "تحديث v2.2.3: إضافة نظام أكواد الأخطاء مع زر نسخ التقرير للدعم السريع",
-  "changelogEn": "Update v2.2.3: Added structured error codes and one-tap report copying for fast support",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.3/ScreenRecorderPro-v2.2.3.apk"
+  "versionCode": 46,
+  "versionName": "2.2.4",
+  "changelogAr": "تحديث v2.2.4: إرجاع خيار اتجاه الفيديو (تلقائي / عمودي / أفقي) مع شرح استخدام كل وضع وتحسين الاتجاه التلقائي للألعاب",
+  "changelogEn": "Update v2.2.4: Restored Video Orientation (Auto / Portrait / Landscape) with usage guide and improved auto-orientation for games",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.4/ScreenRecorderPro-v2.2.4.apk"
 }
