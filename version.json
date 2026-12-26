@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "2.2.5",
-  "changelogAr": "تحديث v2.2.5: إرجاع الفيس كام، أزرار الكاميرا والمايك من الزر العائم قبل وأثناء التسجيل، وإصلاح وتطوير أنيميشن Liquid Glass",
-  "changelogEn": "Update v2.2.5: Restored Facecam, added live Camera & Mic toggles to the floating bubble, and fixed & upgraded Liquid Glass animations",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.5/ScreenRecorderPro-v2.2.5.apk"
+  "versionCode": 48,
+  "versionName": "2.2.6",
+  "changelogAr": "تحديث v2.2.6: طي الشريط العائم تلقائيًا، إخفاء وتحريك شريط الرسم أثناء اللقطة، شارة واسم PRO المخصص، خلفية مخصصة مع مطابقة الألوان لنسخة PRO، وتطوير فقاعة Liquid Glass",
+  "changelogEn": "Update v2.2.6: Auto-docking floating bar, draggable auto-hidden drawing bar during screenshots, custom PRO badge & name, PRO photo wallpaper with auto color matching, and fluid Liquid Glass physics",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.6/ScreenRecorderPro-v2.2.6.apk"
 }
