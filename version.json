@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "2.2.6",
-  "changelogAr": "تحديث v2.2.6: طي الشريط العائم تلقائيًا، إخفاء وتحريك شريط الرسم أثناء اللقطة، شارة واسم PRO المخصص، خلفية مخصصة مع مطابقة الألوان لنسخة PRO، وتطوير فقاعة Liquid Glass",
-  "changelogEn": "Update v2.2.6: Auto-docking floating bar, draggable auto-hidden drawing bar during screenshots, custom PRO badge & name, PRO photo wallpaper with auto color matching, and fluid Liquid Glass physics",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.6/ScreenRecorderPro-v2.2.6.apk"
+  "versionCode": 49,
+  "versionName": "2.2.7",
+  "changelogAr": "تحديث v2.2.7: إضافة التفعيل المباشر عبر معرّف الجهاز (Device ID) مع زر نسخ بجانب نظام الأكواد القديم",
+  "changelogEn": "Update v2.2.7: Added direct Device ID activation with one-tap copy alongside classic activation codes",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.7/ScreenRecorderPro-v2.2.7.apk"
 }
