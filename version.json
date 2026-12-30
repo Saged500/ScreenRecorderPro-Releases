@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "2.2.8",
-  "changelogAr": "تحديث v2.2.8: إظهار المعرف الخاص بك (ID) دائمًا مع زر النسخ ودعم إعادة التفعيل الفوري بعد الإيقاف",
-  "changelogEn": "Update v2.2.8: Always-visible Device ID with Copy button and instant re-activation after disabling",
-  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.2.8/ScreenRecorderPro-v2.2.8.apk"
+  "versionCode": 51,
+  "versionName": "2.3.0",
+  "changelogAr": "تحديث v2.3.0: زر التسجيل السريع في شريط الإشعارات، الإيقاف الذكي (بالهز/قفل الشاشة/مؤقت)، إظهار النقرات، إطار RGB للفيس كام، شعار علامة مائية PNG، تحويل مقطع إلى GIF، تقدير مدة التسجيل المتبقية، وإصلاح كتم المايك مع الصوت الداخلي",
+  "changelogEn": "Update v2.3.0: Quick Settings Tile, Smart Stop (Shake/Screen Off/Timer), Show Touches, animated RGB Facecam border, PNG logo watermark, video-to-GIF export, remaining recording time estimate, and fixed mic mute with internal audio",
+  "downloadUrl": "https://github.com/Saged500/ScreenRecorderPro-Releases/releases/download/v2.3.0/ScreenRecorderPro-v2.3.0.apk"
 }
